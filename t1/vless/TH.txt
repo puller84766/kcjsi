@@ -1,1 +1,0 @@
-vless://05f53797-bd04-4006-8a78-41c071e67837@108.138.26.63:80?security=none&type=ws&path=%2Ftikvpn2%2F&host=d27g7kjkk3cw22.cloudfront.net&packetEncoding=xudp#%F0%9F%87%B9%F0%9F%87%AD%20Thailand%2C%20Nonthaburi%20%7C%20%5BBL%5D
