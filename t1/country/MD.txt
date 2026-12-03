@@ -1,0 +1,1 @@
+vless://ca416814-a49f-4994-8558-b0475df6b217@194.110.247.29:443?type=grpc&security=reality&sni=www.aviasales.com&pbk=vpiV7ukvAQVCWcc5GDc9nhn0H1xedFeKmMXFEDChJiY&sid=0d7fa202&fp=firefox&serviceName=grpc#%D0%91%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20VPN%20tg:VLESSFORU%20%F0%9F%87%B2%F0%9F%87%A9
