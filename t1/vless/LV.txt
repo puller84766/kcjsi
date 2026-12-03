@@ -1,1 +1,0 @@
-vless://81c91c05-179f-4b87-95ca-3306677fb310@46.247.41.18:443?sni=g-it-3.newdomainreska.beer&type=grpc&serviceName=g3x&fp=firefox&security=tls#%F0%9F%87%B1%F0%9F%87%BBLV_1%7C1.7MB/s

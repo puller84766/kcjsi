@@ -1,1 +1,0 @@
-vless://aec51c1d-4f3c-480f-82a7-34daad8361b5@193.26.115.75:443?flow=xtls-rprx-vision&pbk=wtQ7nhRvDdIS64TTzPAu6ilX18o_hE44h-zZRVWQPmg&security=reality&sid=60dd086656ec1388&sni=rdpbh.serv-vless.ru&type=raw#Rose%20%7C%20%F0%9F%87%B7%F0%9F%87%B4%20RO%20%7C%20VLESS%20%7C%204615

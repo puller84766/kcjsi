@@ -1,1 +1,0 @@
-vless://d6517c1d-f348-4435-a82d-a8c0f6ceef5a@82.47.62.158:443?flow=xtls-rprx-vision&type=raw&security=reality&sni=www.telekom.gr&pbk=LC4xpBqrAkQ-vk4b3AZGAIx-pXfzxih6Hia-sN_0SD8&sid=e9ebeac3d77ae9e2&fp=chrome#%D0%91%D0%B5%D1%81%D0%BF%D0%BB%D0%B0%D1%82%D0%BD%D1%8B%D0%B9%20VPN%20tg:VLESSFORU%20%F0%9F%87%AC%F0%9F%87%B7
