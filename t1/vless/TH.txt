@@ -1,5 +1,2 @@
-vless://7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311@188.114.97.1:443?&security=tls&fp=chrome&sni=orc.a56.me&type=ws&headerType=none&host=orc.a56.me&path=%2Fcdnws#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%2C%20Nongseong-dong%20%7C%20%5BBL%5D
-vless://7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311@188.114.97.1:443?&security=tls&fp=chrome&sni=orc.a56.me&type=ws&headerType=none&host=orc.a56.me&path=/cdnws#🇷🇺
-vless://7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311@188.114.97.1:443?host=orc.a56.me&path=%2Fcdnws&security=tls&sni=orc.a56.me&type=ws#%F0%9F%87%B0%F0%9F%87%B7%20South%20Korea%2C%20Nongseong-dong%20%7C%20%5BBL%5D
-vless://7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311@188.114.97.1:443?path=/cdnws&security=tls&encryption=none&insecure=0&host=orc.a56.me&fp=chrome&type=ws&allowInsecure=0&sni=orc.a56.me#@ConfigV2RayNG
+vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@aisplay.ais.co.th:80?host=d18hybc8il36ui.cloudfront.net&path=%2Fzaya&security=none&sni=aisplay.ais.co.th&type=ws#%F0%9F%87%B9%F0%9F%87%AD%20Thailand%2C%20Don%20Mueang%20%7C%20%5BBL%5D
 vless://c8c991f5-78b3-4224-918c-3b973fc1b42a@aisplay.ais.co.th:80?host=d18hybc8il36ui.cloudfront.net&path=%2Fzaya&security=none&type=ws#%F0%9F%87%B9%F0%9F%87%AD%20Thailand%2C%20Don%20Mueang%20%7C%20%5BBL%5D
