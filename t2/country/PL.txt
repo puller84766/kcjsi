@@ -1,3 +1,2 @@
-vless://0bd8c571-79e9-413a-8d82-e59ee8654834@2.27.244.54:443?type=grpc&security=tls&fp=firefox&sni=pl4.mediacorp.fyi&serviceName=mobile.api.Event#%F0%9F%87%B3%F0%9F%87%B1%20The%20Netherlands%2C%20Amsterdam%20%28Amsterdam%20City%20Centre%29%20%7C%20%5BBL%5D
 vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=31tawwo0.virtual-network.lol&type=tcp#🟢43@oneclickvpnkeys
-vless://743064d5-f1d6-4c04-bc2d-280eb047a750@144.31.171.20:443?security=tls&sni=pl2.omgcloud.ru&alpn=http%2F1.1&fp=edge&type=grpc&serviceName=#%F0%9F%87%B5%F0%9F%87%B1%20Poland%2C%20Warsaw%20%7C%20%5BBL%5D
+vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?encryption=none&fp=chrome&security=tls&sni=pl2.omgcloud.ru&type=grpc#🇵🇱06
