@@ -1,2 +1,1 @@
 vless://352a250d-080b-47b5-b7db-f9f8fa31c551@45.194.66.177:443?encryption=none&flow=xtls-rprx-vision&fp=chrome&security=tls&sni=31tawwo0.virtual-network.lol&type=tcp#🟢43@oneclickvpnkeys
-vless://84a28628-23f2-41b4-a13e-e24dbe39da23@drive.papar.online:443?type=raw&security=reality&sni=drive.papar.online&fp=firefox&pbk=yI6maXxTQ8zRHg39X8YMQtKW-IVfNIn0_OCUIQKmcXw&flow=xtls-rprx-vision#Rose%20%7C%20%F0%9F%87%A6%F0%9F%87%AA%20AE%20%7C%20VLESS%20%7C%202110
