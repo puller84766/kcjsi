@@ -1,0 +1,1 @@
+vless://f89f6a45-0ef5-463e-b0ce-10ceb7ba6044@196.242.10.64:443?type=grpc&security=reality&fp=firefox&pbk=9tLNjaDv04IT7lzxxv9GmHY8TZy1OdZ1IYJKGJcI7xI&sid=93dc5bd3c245edc3&sni=00a70eg.il1.safetunn.shop&serviceName=6b8f273de0a8#%F0%9F%87%AE%F0%9F%87%B1%20Israel%2C%20Tel%20Aviv%20%7C%20%5BBL%5D
