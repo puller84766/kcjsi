@@ -1,1 +1,0 @@
-vless://ccfeb51c-4d82-498c-a35a-d5681e2e17ef@31.76.114.26:8443?security=reality&encryption=none&pbk=36xnMidNPz8LC4SBxIFk3OW7ov1nl3n4s46S1IGbhGo&fp=chrome&type=grpc&serviceName=vless-grpc-reality&sni=severny-bloknot.duckdns.org&sid=d2b6ca7e6f48b430#@ConfigV2RayNG
