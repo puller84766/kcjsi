@@ -1,2 +1,0 @@
-vless://24073efa-b561-4a0f-bc4c-7ef4e73f641c@latvia-1.shared-download.vip:443?type=raw&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=bSfla4Qez7GP30g4u1kcEuucP8xNNng19uGPAefRXHQ&sid=6ba85179e30d4fc2&sni=latvia-1.shared-download.vip#0546%20|%20%F0%9F%8C%90%20Unknown%20|%20VLESS%20|%20TG:%20@YoutubeUnBlockRu
-vless://80de563a-cac8-40ea-8cb0-4cb082dd92f9@5.178.109.174:14430?type=ws&host=5.178.109.174&path=/vless#%F0%9F%87%B8%F0%9F%87%AA%5Bwww.v2nodes.com%5D%20vless-SE-1...%20%231
