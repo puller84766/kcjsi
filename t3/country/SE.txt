@@ -1,0 +1,2 @@
+vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?security=tls&type=grpc&sni=138-124-86-230.sslip.io&serviceName=138-124-86-230-sslip-io#%F0%9F%87%A8%F0%9F%87%AD%20Switzerland%20-%20Unknown%20%7C%20138.124.86.230%3A48115%2010
+vless://d15522ca-4673-47a8-8b05-fdbb00cc2ab1@136.148.219.215:443?flow=xtls-rprx-vision&security=reality&sni=samtalsrum.mooo.com&fp=firefox&pbk=W_Gh2SipeptUT6nDrxghHTWJRx4Je0A0VWEa3GZZmDc#%F0%9F%87%B8%F0%9F%87%AA%20Sweden%2C%20%C3%84lvsj%C3%B6%20%7C%20%5BBL%5D
